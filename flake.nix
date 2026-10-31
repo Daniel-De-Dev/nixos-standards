@@ -24,6 +24,7 @@
               "result/**"
               ".direnv/**"
               "node_modules/**"
+              "**/node_modules/**"
               "target/**"
               "bin/**"
               "obj/**"
@@ -53,7 +54,7 @@
               simplify = true;
             };
 
-            # Markdown, YAML, JSON, JS, and TS via Prettier
+            # CSS, Markdown, YAML, JSON, JavaScript, and TypeScript via Prettier
             programs.prettier = {
               enable = true;
               includes = [
@@ -61,8 +62,14 @@
                 "*.yaml"
                 "*.yml"
                 "*.json"
+                "*.jsonc"
+                "*.css"
                 "*.js"
+                "*.mjs"
+                "*.cjs"
                 "*.ts"
+                "*.mts"
+                "*.cts"
                 "*.jsx"
                 "*.tsx"
               ];
